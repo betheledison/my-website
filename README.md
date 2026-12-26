@@ -35,6 +35,6 @@ This repository serves as a **Technical Ledger** for the Bethel Edison brand. It
 > "Before you trust, you have to listen. But unless Christ’s Word is preached, there’s nothing to listen to." — **Romans 10:17**
 
 ---
-© 2026 BETHEL EDISON // SIGNAL CONTROL. All systems active.
+© 2027 BETHEL EDISON // SIGNAL CONTROL. All systems active.
 
 
